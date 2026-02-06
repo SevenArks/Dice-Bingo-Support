@@ -77,7 +77,7 @@
 
 ### 버그 제보 / 건의사항
 
-[Issues](https://github.com/SevenArks/Dice-Bingo-Support/issues)에서 버그 제보나 건의사항을 남겨주세요.
+[Issues](https://github.com/SevenArks/Royal-Dice-Bingo-Support/issues)에서 버그 제보나 건의사항을 남겨주세요.
 
 **버그 제보 시:**
 - 버그 발생 상황 설명
@@ -157,7 +157,7 @@ Place dice one by one on a 5x5 bingo board, complete horizontal, vertical, and d
 
 ### Bug Reports / Suggestions
 
-Please submit bug reports or suggestions via [Issues](https://github.com/SevenArks/Dice-Bingo-Support/issues).
+Please submit bug reports or suggestions via [Issues](https://github.com/SevenArks/Royal-Dice-Bingo-Support/issues).
 
 **For bug reports:**
 - Describe the situation
@@ -238,7 +238,7 @@ Please submit bug reports or suggestions via [Issues](https://github.com/SevenAr
 
 ### バグ報告 / 提案
 
-[Issues](https://github.com/SevenArks/Dice-Bingo-Support/issues)でバグ報告や提案をお願いします。
+[Issues](https://github.com/SevenArks/Royal-Dice-Bingo-Support/issues)でバグ報告や提案をお願いします。
 
 **バグ報告時:**
 - 状況の説明
