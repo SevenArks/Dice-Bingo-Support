@@ -1,7 +1,5 @@
 # Royal Dice Bingo
 
-![Royal Dice Bingo](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4280730/header.jpg)
-
 [![Steam](https://img.shields.io/badge/Steam-Available-blue?logo=steam&logoColor=white)](https://store.steampowered.com/app/4280730)
 
 ---
